@@ -1,0 +1,4 @@
+interface:
+  display_name: "Gleitschirm-Saison-Reflexion"
+  short_description: "Deine Flugsaison im Gespräch reflektieren"
+  default_prompt: "Begleite mich mit $gleitschirm-saison-reflexion durch meine Saison."

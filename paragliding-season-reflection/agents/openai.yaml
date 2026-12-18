@@ -1,0 +1,4 @@
+interface:
+  display_name: "Paragliding Season Reflection"
+  short_description: "Reflect on your flying season in a conversation"
+  default_prompt: "Use $paragliding-season-reflection to help me reflect on my flying season."
